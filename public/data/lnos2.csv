@@ -34,7 +34,7 @@ brazil,experimental rock,playboy,pusher174,7.0,https://cdn-images.dzcdn.net/imag
 brazil,shoegaze,de areia e sal,sonhos tomam conta,6.0,https://cdn-images.dzcdn.net/images/cover/4db3fcc0e3a63758ce418443061a30f7/250x250-000000-80-0-0.jpg,2715134502
 brazil,shoegaze,hear a whisper,"terraplana, winter",8.0,https://cdn-images.dzcdn.net/images/cover/a35ba72c2ff1ff70f8a7a1330e5217b2/250x250-000000-80-0-0.jpg,3190780191
 brazil,indie rock,germaboys | a crise do prensado,quem e voce alice,8.0,https://cdn-images.dzcdn.net/images/cover/00efd572fdd1a338ecce31aaeb0aca70/250x250-000000-80-0-0.jpg,2535852651
-brazil,indie rock,coincidência,key vs. locket,10.0,https://cdn-images.dzcdn.net/images/cover/482bd9a333a586efd84162b12277d313/250x250-000000-80-0-0.jpg,3237608971
+brazil,indie rock,coincidência,key vs. locket,10.0,,
 brazil,indie rock,alarmes de incêndio,def,8.0,https://cdn-images.dzcdn.net/images/cover/0125d21d0db65a21c726be9783ff2af7/250x250-000000-80-0-0.jpg,3246635601
 brunei,indie rock,i don't want to go home,guerilla orchestra,7.0,https://cdn-images.dzcdn.net/images/cover/4a35037c42f57a1de58321df1b042aee/250x250-000000-80-0-0.jpg,2287278497
 bulgaria,alt rock,do mene e mayka ti,TDK,7.5,https://cdn-images.dzcdn.net/images/cover/441c368c90e7f69fca6b39fe9766c6c3/250x250-000000-80-0-0.jpg,3188501761
@@ -60,7 +60,7 @@ croatia,psychedelic rock,meke ruke,cuvarkuca,7.0,https://cdn-images.dzcdn.net/im
 croatia,rock,bez tebe,detour,8.0,https://cdn-images.dzcdn.net/images/cover/9d53b91872b62fa6bbdd5d1cb02d3b48/250x250-000000-80-0-0.jpg,592461612
 czechia,experimental rock,sign n spell,here,7.0,https://cdn-images.dzcdn.net/images/cover/b82b7615d3eeb998417ffa12489d94b3/250x250-000000-80-0-0.jpg,61261440
 cuba,shoegaze,no te veo,land whales,8.7,https://cdn-images.dzcdn.net/images/cover/1e424e53d1b4f9e808a0ebba4ae7a1e7/250x250-000000-80-0-0.jpg,2097286837
-denmark,alt rock,fencesitters,inventory,7.0,https://cdn-images.dzcdn.net/images/cover/844b0ddc8226796eaafcfdd33e84f214/250x250-000000-80-0-0.jpg,3090041221
+denmark,alt rock,fencesitters,inventory,7.0,https://cdn-images.dzcdn.net/images/cover/5a6cf42002c8e92c0ad10c5f8f1d62e9/250x250-000000-80-0-0.jpg,3116768341
 dominican republic,shoegaze,sigue sigue no pares,vestidos,7.5,,
 united kingdom,indie rock,prunus,new luna,7.5,https://cdn-images.dzcdn.net/images/cover/22d1d4029aa570599b2f90979ec79c29/250x250-000000-80-0-0.jpg,954709762
 ecuador,alt rock,sindrome de uppsala,biorn borg,8.0,https://cdn-images.dzcdn.net/images/cover/067ff5688ef4989b36cdc7fc94c6d9d1/250x250-000000-80-0-0.jpg,67268320
@@ -77,7 +77,7 @@ france,electronic,safety crash,tapeworms,8.0,https://cdn-images.dzcdn.net/images
 germany,alternative,pausenlied,125 rue montmartre,9.0,https://cdn-images.dzcdn.net/images/cover/6d750063ca2a2d7af9b098256f40ed17/250x250-000000-80-0-0.jpg,1905489397
 germany,indie rock,nacht,betterov,7.0,https://cdn-images.dzcdn.net/images/cover/c0e94489a4429dd29e89dbc30547e829/250x250-000000-80-0-0.jpg,903772342
 germany,alternative,disco hijack,125 rue montmartre,8.5,https://cdn-images.dzcdn.net/images/cover/6d750063ca2a2d7af9b098256f40ed17/250x250-000000-80-0-0.jpg,1905489447
-germany,indie rock,angst,betterov,7.5,https://cdn-images.dzcdn.net/images/cover/d14c430470039cf6e0ed50ea09ff5ed8/250x250-000000-80-0-0.jpg,851310252
+germany,indie rock,angst,betterov,7.5,https://cdn-images.dzcdn.net/images/cover/c0e94489a4429dd29e89dbc30547e829/250x250-000000-80-0-0.jpg,903772302
 germany,alternative,revolter,125 rue montmartre,8.0,https://cdn-images.dzcdn.net/images/cover/6d750063ca2a2d7af9b098256f40ed17/250x250-000000-80-0-0.jpg,1905489457
 germany,alternative,gegenstück,monochrome,8.8,https://cdn-images.dzcdn.net/images/cover/adddc14ce35b6b7ec5ced58e8bcfffbf/250x250-000000-80-0-0.jpg,3184565431
 germany,alternative,hands and arrows,sometree,8.5,https://cdn-images.dzcdn.net/images/cover/056942086d3ac772eee6ecec3adfaa53/250x250-000000-80-0-0.jpg,3971568
@@ -149,7 +149,7 @@ netherlands,indie rock,fallen foster,bettie serveert,9.5,https://cdn-images.dzcd
 netherlands,indie rock,rudder,bettie serveert,9.0,https://cdn-images.dzcdn.net/images/cover/de23af743c4fd64d1584417e99991e41/250x250-000000-80-0-0.jpg,3101647
 netherlands,indie rock,geek,bettie serveert,8.6,https://cdn-images.dzcdn.net/images/cover/de23af743c4fd64d1584417e99991e41/250x250-000000-80-0-0.jpg,3101639
 new zealand,indie rock,all i need,bleeding star,8.0,,
-north macedonia,alt rock,peski nakaj doma,Дивоградба (divogradka),9.0,https://cdn-images.dzcdn.net/images/cover/2d9f24e1920cb3d8bb53ac9171f84bab/250x250-000000-80-0-0.jpg,1650662322
+north macedonia,alt rock,peski nakaj doma,Дивоградба (divogradka),9.0,,
 nigeria,rock,amin,clayrocksu,6.7,https://cdn-images.dzcdn.net/images/cover/d4c227014d5a15fa090d2f149a660e6f/250x250-000000-80-0-0.jpg,2782196642
 nigeria,rock,oge,clayrocksu,7.0,https://cdn-images.dzcdn.net/images/cover/d4c227014d5a15fa090d2f149a660e6f/250x250-000000-80-0-0.jpg,2782196582
 nigeria,rock,arike (kunmie),clayrocksu,8.0,,
@@ -186,7 +186,7 @@ singapore,midwest emo,cabin fever,subsonic eye,8.8,https://cdn-images.dzcdn.net/
 singapore,midwest emo,dijangka,subsonic eye,9.0,https://cdn-images.dzcdn.net/images/cover/799b6ceb2df7f738d2ed2d2a20e3e945/250x250-000000-80-0-0.jpg,1493444492
 singapore,midwest emo,matahari,subsonic eye,8.0,https://cdn-images.dzcdn.net/images/cover/799b6ceb2df7f738d2ed2d2a20e3e945/250x250-000000-80-0-0.jpg,1493444502
 south africa,pop rock (?) ,cokehead,internet girl,9.5,https://cdn-images.dzcdn.net/images/cover/43aa779f0b6b2cfe47fe74e6adb21d03/250x250-000000-80-0-0.jpg,3234563431
-south korea,alternative,go back,se so neon,9.0,,
+south korea,alternative,go back,se so neon,9.0,https://cdn-images.dzcdn.net/images/cover/fd96d7095ae6f197bdf97449dfa2cbf3/250x250-000000-80-0-0.jpg,768026432
 south korea,indie rock,there there,crystal tea,8.5,https://cdn-images.dzcdn.net/images/cover/36f5ba348cc822b74c0dee063368bb82/250x250-000000-80-0-0.jpg,876461932
 south korea,shoegaze,beautiful world,parannoul,9.8,https://cdn-images.dzcdn.net/images/cover/a47abbc73a5db7a2b3df94c5fc721c7b/250x250-000000-80-0-0.jpg,1345601152
 sri lanka,funk,sticky like glue,the soul,8.0,https://cdn-images.dzcdn.net/images/cover/4d2124097ebbbd051d2bd31fe7c32ccd/250x250-000000-80-0-0.jpg,920032372
